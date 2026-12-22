@@ -19,6 +19,7 @@ export default function Footer() {
           <a href="/#contato" className="hover:text-blue-400">Localização</a>
           <a href="/livraria" className="hover:text-blue-400">Livraria</a>
           <a href="/estudo" className="hover:text-blue-400">Estudo</a>
+          <a href="/prestacao-de-contas" className="hover:text-blue-400">Transparência</a>
         </div>
 
         <div className="flex items-center gap-3">
