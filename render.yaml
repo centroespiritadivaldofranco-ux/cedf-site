@@ -9,6 +9,9 @@ services:
         value: https://cedf-site-backend.onrender.com
     routes:
       - type: rewrite
+        source: /prestacao-de-contas
+        destination: /prestacao-de-contas/index.html
+      - type: rewrite
         source: /*
         destination: /index.html
 
